@@ -1,0 +1,71 @@
+1. Define the Purpose and Goals
+Who is the site for? (target audience)
+What do you want them to do? (buy, sign up, read, learn, contact, etc.)
+What’s the core value the site provides?
+*************************************************************
+The purpose of this website is to assist in tracking calories, meal plans, macro, and micronutrient intake.
+This project is mainly oriented towards helping me achieve a healthier lifestyle for free, but it can be used by anyone wanting a free application to help their nutrition.
+The idea is to create an account that holds your physical information, and you can then select what you want to achieve, such as weight loss in weight maintenance. The site will then give you
+a daily calorie intake alongside the recommended macronutrient intake. From there, you can input meals you eat throughout the day to help track how much you are consuming. Finally, you can save previous 
+meals you've eaten to assist in adding certain meals to your daily intake. 
+*************************************************************
+2. Research & Inspiration
+Check competitor websites (what they do well/poorly).
+Gather examples of layouts, colours, and functionality you like.
+Make notes on features you need (e.g., blog, shop, booking system).
+*************************************************************
+calorie tracker: intake physical information and returns maintainence caloies 
+
+*************************************************************
+3. Content & Features List
+Write down the essential pages (Home, About, Services, Contact, etc.).
+List features (forms, search, gallery, login system, etc.).
+Start drafting the actual content (headings, text, images).
+*************************************************************
+
+*************************************************************
+4. Information Architecture
+Make a site map (a flow diagram showing page hierarchy).
+Decide navigation structure (main menu, footer links, sidebars).
+Ensure user journey flows logically (e.g., Home → Services → Contact).
+*************************************************************
+Signup page: sign in and redirects you to the homepage 
+Homepage: homepage, general profile information, streak of how long you've been able to meet your goals 
+Calorie and nutrition tracker: holds your daily calories and nutritional goals, what you've eaten today, and what you have remaining, holds saved meals, and a search bar with ingredients/ foods that you can add to your eaten table, resets each day
+
+*************************************************************
+5. Wireframing / Sketches
+Roughly sketch layouts for each page (boxes for images, text, buttons).
+Focus on user experience (easy to scan, clear call-to-actions).
+Tools: pen and paper, Figma, Adobe XD, or even simple PowerPoint.
+*************************************************************
+
+*************************************************************
+6. Design
+Pick colour scheme, fonts, and style (consistent branding).
+Create mockups of key pages.
+Ensure accessibility (contrast, readable text, mobile responsiveness).
+*************************************************************
+
+*************************************************************
+7. Technical Planning
+Choose platform (WordPress, custom code, Shopify, etc.).
+Decide on hosting & domain.
+Plan integrations (payment systems, analytics, email signup).
+*************************************************************
+
+*************************************************************
+8. Development & Testing
+Build in stages (start with basic structure).
+Test on desktop and mobile.
+Check loading speed, broken links, and usability.
+*************************************************************
+
+*************************************************************
+9. Launch & Maintain
+Do a final pre-launch checklist (SEO, content proofreading, analytics setup).
+Go live.
+Maintain with updates, new content, and performance checks.
+*************************************************************
+
+*************************************************************
