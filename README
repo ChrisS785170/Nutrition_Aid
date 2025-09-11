@@ -14,7 +14,7 @@ Check competitor websites (what they do well/poorly).
 Gather examples of layouts, colours, and functionality you like.
 Make notes on features you need (e.g., blog, shop, booking system).
 *************************************************************
-calorie tracker: intake physical information and returns maintainence caloies 
+calorie tracker: intake physical information and returns maintenance calories 
 
 *************************************************************
 3. Content & Features List
@@ -22,7 +22,10 @@ Write down the essential pages (Home, About, Services, Contact, etc.).
 List features (forms, search, gallery, login system, etc.).
 Start drafting the actual content (headings, text, images).
 *************************************************************
-
+Signup/login: page to verify user and grab needed information, on signup, the user should input their current physical data. 
+Home: displays profile, current physical data, current remaining calories for the day, (maybe suggested foods but unlikely, high-end feature)
+About: an about page just describing purpose, goals, and future features.
+Nutrition Tracker:i nput food youve eaten, calculates remaining calories, macro and micronutrient recommended for the day, resets at 12 pm each day 
 *************************************************************
 4. Information Architecture
 Make a site map (a flow diagram showing page hierarchy).
